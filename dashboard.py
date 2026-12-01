@@ -110,12 +110,12 @@ def page_t1() -> None:
 
 def page_t3a() -> None:
     hero("Task 3 · Option A", "Team's comparison page: select countries and compare.", "Task 3")
-    embed("task3_alt_B_select.py", "data/processed/task3_alt_B_select.html", 980)
+    embed("task3_alt_B_select.py", "task3_alt_B_select.html", 980)
 
 
 def page_t3b() -> None:
-    hero("Task 3 · Option B", "Team's comparison page: inflation by horizon band.", "Task 3")
-    embed("task3_alt_horizon.py", "data/processed/task3_alt_horizon.html", 980)
+    hero("Task 3 · Option B", "Team's heatmap: speed of work by country and year.", "Task 3")
+    embed("task3_alt_heatmap.py", "task3_alt_heatmap.html", 980)
 
 
 def page_t4() -> None:
