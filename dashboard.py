@@ -179,7 +179,7 @@ def page_t3b() -> None:
 def page_t4() -> None:
     hero("Currency valuation over time",
          "Percentage above or below the Big Mac fair value against the US dollar.", "Task 4")
-    embed("task4_currency_valuation_updated.py", "task4_currency_valuation_updated.html", 1400,
+    embed("task4_currency_valuation_updated.py", "task4_currency_valuation_over_time.html", 1400,
           "Each country has its own time axis and scale.")
 
 
