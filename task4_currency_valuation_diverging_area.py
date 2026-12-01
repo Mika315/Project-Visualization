@@ -8,7 +8,7 @@ import pandas as pd
 from plotly.offline import get_plotlyjs
 
 HERE = Path(__file__).resolve().parent
-SOURCE = HERE / 'bigmac_clean.csv'
+SOURCE = HERE / 'data' / 'processed' / 'bigmac_clean.csv'
 OUTPUT = HERE / 'task4_currency_valuation_diverging_area.html'
 
 # Load and prepare

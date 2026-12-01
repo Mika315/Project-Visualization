@@ -33,7 +33,7 @@ FIRST_YEAR = 2005
 MAX_D = 42                     # circle diameter (px) of the richest country
 
 here = os.path.dirname(os.path.abspath(__file__))
-csv = next((a for a in sys.argv[1:] if a.endswith('.csv')), os.path.join(here, 'bigmac_clean.csv'))
+csv = next((a for a in sys.argv[1:] if a.endswith('.csv')), os.path.join(here, 'data', 'processed', 'bigmac_clean.csv'))
 out_html = os.path.join(os.path.dirname(os.path.abspath(csv)), 'task3_alt_B_select.html')
 df = pd.read_csv(csv)
 

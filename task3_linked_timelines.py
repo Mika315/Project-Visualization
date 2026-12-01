@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 
 here=Path(__file__).resolve().parent
-src=Path(sys.argv[1]) if len(sys.argv)>1 else here/'bigmac_clean.csv'
+src=Path(sys.argv[1]) if len(sys.argv)>1 else here/'data'/'processed'/'bigmac_clean.csv'
 d=pd.read_csv(src)
 d=d[(d.iso_a3!='VEN') & ~((d.iso_a3=='SAU') & (d.year==2004))]
 g=d.groupby(['iso_a3','name','region','year'],as_index=False).agg(price=('local_price','mean'),fx=('dollar_ex','mean'),cpi=('cpi_inflation_pct','first'),gdp=('gdp_per_capita','first')).sort_values(['iso_a3','year'])

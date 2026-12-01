@@ -27,7 +27,7 @@ import streamlit.components.v1 as components
 st.set_page_config(page_title="Big Mac Index – Real Purchasing Power", layout="wide")
 
 HERE = Path(__file__).parent
-DATA = HERE / "bigmac_clean.csv"
+DATA = HERE / "data" / "processed" / "bigmac_clean.csv"
 TITLE_GREEN = "#1B5E20"
 REGION_COLORS = {          # categorical hues, fixed order (identity channel)
     "Asia": "#2a78d6",

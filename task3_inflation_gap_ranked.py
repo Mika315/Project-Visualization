@@ -6,7 +6,7 @@ import pandas as pd
 from plotly.offline import get_plotlyjs
 
 HERE=Path(__file__).resolve().parent
-raw=pd.read_csv(HERE/'bigmac_clean.csv')
+raw=pd.read_csv(HERE/'data'/'processed'/'bigmac_clean.csv')
 # Match the original alternative's preparation and base years.
 raw=raw[(raw.iso_a3!='VEN') & ~((raw.iso_a3=='SAU') & (raw.year==2004))]
 yearly=raw.groupby(['iso_a3','name','region','year'],as_index=False).agg(local_price=('local_price','mean'),dollar_ex=('dollar_ex','mean'),cpi_inflation_pct=('cpi_inflation_pct','first'),gdp=('gdp_per_capita','first')).sort_values(['iso_a3','year'])

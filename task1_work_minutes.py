@@ -17,7 +17,7 @@ import pandas as pd
 from plotly.offline import get_plotlyjs
 
 HERE = Path(__file__).resolve().parent
-SOURCE = HERE / "bigmac_clean.csv"
+SOURCE = HERE / "data" / "processed" / "bigmac_clean.csv"
 OUTPUT = HERE / "task1_work_minutes.html"
 MIN_COUNTRIES_PER_YEAR = 5
 DEFAULT_YEAR = 2020

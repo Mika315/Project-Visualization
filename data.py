@@ -5,7 +5,7 @@ import pandas as pd
 import plotly.express as px
 
 
-path = os.path.dirname(os.path.abspath(__file__))
+path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'raw')
 
 
 print('Checking files in folder:', os.listdir(path if os.path.exists(path) else '.'))
@@ -168,7 +168,7 @@ final_cols = [
 ]
 clean = df[final_cols].sort_values(['name', 'date'])
 
-output_file = os.path.join(path, 'bigmac_clean.csv')
+output_file = os.path.join(os.path.dirname(path), 'processed', 'bigmac_clean.csv')
 clean.to_csv(output_file, index=False, encoding='utf-8-sig')
 print(f'Done! Clean file saved locally to: {output_file}')
 
