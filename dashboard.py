@@ -40,14 +40,14 @@ CSS = f"""
   h1, h2, h3 {{ color: {DARK}; }}
 
   /* content pages header */
-  .mc-hero {{ background: {RED}; color: #fff; border-radius: 18px; padding: 28px 34px;
+  .mc-hero {{ background: #fff; color: {DARK}; border-radius: 18px; padding: 28px 34px;
              border-bottom: 10px solid {YELLOW}; box-shadow: 0 6px 18px rgba(0,0,0,.15);
              margin-bottom: 1.2rem; }}
-  .mc-kicker {{ display: inline-block; background: {YELLOW}; color: {DARK}; font-weight: 800;
+  .mc-kicker {{ display: inline-block; background: {YELLOW}; color: {DARK}; font-weight: 700;
                border-radius: 999px; padding: 2px 14px; font-size: .85rem;
                letter-spacing: .08em; text-transform: uppercase; }}
-  .mc-hero h1 {{ color: #fff; font-weight: 900; margin: .5rem 0 .2rem; font-size: 2.1rem; }}
-  .mc-hero p {{ margin: 0; font-size: 1.05rem; }}
+  .mc-hero h1 {{ color: {DARK}; font-weight: 700; margin: .5rem 0 .2rem; font-size: 2.1rem; }}
+  .mc-hero p {{ margin: 0; font-size: 1.05rem; color: {GREY}; }}
   .mc-note {{ background: #fff; border-left: 6px solid {YELLOW}; border-radius: 10px;
              padding: 10px 14px; color: {DARK}; margin-bottom: 12px; }}
 
@@ -55,9 +55,9 @@ CSS = f"""
   .home {{ direction: rtl; text-align: right; font-family: "Segoe UI", Arial, sans-serif; color: {BROWN}; }}
   .home-hero {{ background: #fff; border-radius: 22px; padding: 30px 30px 26px;
                border-bottom: 8px solid {YELLOW}; box-shadow: 0 4px 14px rgba(90,46,18,.08); margin-bottom: 22px; }}
-  .home-kicker {{ display: inline-block; background: {RED}; color: #fff; font-weight: 800; border-radius: 999px;
+  .home-kicker {{ display: inline-block; background: {YELLOW}; color: {DARK}; font-weight: 700; border-radius: 999px;
                  padding: 2px 12px; font-size: .78rem; }}
-  .home-hero h1 {{ margin: 12px 0 8px; font-size: 2rem; font-weight: 900; line-height: 1.2; color: {BROWN}; }}
+  .home-hero h1 {{ margin: 12px 0 8px; font-size: 2rem; font-weight: 700; line-height: 1.2; color: {DARK}; }}
   .home-hero p {{ margin: 0; font-size: 1.02rem; max-width: 760px; color: {GREY}; line-height: 1.6; }}
   .stats {{ display: flex; gap: 14px; flex-wrap: wrap; margin-top: 20px; }}
   .stat {{ flex: 1 1 160px; background: {CREAM}; border-radius: 16px; padding: 14px 18px;
